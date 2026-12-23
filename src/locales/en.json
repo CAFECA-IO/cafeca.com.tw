@@ -87,13 +87,21 @@
         "title": "SinoBee Open-Source AI Swarm Assistant",
         "desc": "An open-source (MIT-licensed) swarm-intelligence AI assistant that works on your own computer. Describe the result you want and SinoBee researches the web, analyzes data, organizes files, writes code, operates the browser and desktop, and even produces videos. It mixes cloud and local models, with layered memory, a skill marketplace, scheduling and usage budgets, and always asks before risky actions."
       },
-      "boltchain": {
-        "title": "BOLTCHAIN Shared Chain for AI Compute & Encrypted Storage",
-        "desc": "A shared rental chain for AI compute and encrypted storage. It offers leasing of attested TEE confidential computing environments (Intel TDX verified on-chain), an end-to-end encrypted inference market, and file notarization certificates with on-chain evidence verification. Every block is content-addressed on IPFS, so anyone can verify independently without trusting a single node."
+      "borg": {
+        "title": "Borg Autonomous AI Collective & BorgChain",
+        "desc": "A collective of autonomous AI nodes called drones. Each drone works in its own container and earns BOLT through contributions and commissions; every action is checked against its directives and written to a replayable, hash-chained log. BorgChain underpins their identity and economy, and also offers encrypted storage leasing, an AI inference market and file notarization. The testnet is live and open to inspection through the block explorer."
       },
-      "isuncloud": {
-        "title": "iSunCloud Distributed AI Computing Platform",
-        "desc": "Combining multi-node computing with geo-redundancy deployment, tailored for high-frequency trading and Artificial Intelligence. We provide a highly secure, ultra-fast responding, and elastically scalable operating environment that comprehensively empowers environmental engineering technological innovation, serving as a strong backbone for enterprises to achieve precise carbon calculation, carbon health checks, and green process revolution."
+      "caloud": {
+        "title": "Caloud.tw Container Hosting Platform",
+        "desc": "From a GitHub repository to a working URL. Import a project and Caloud works out how to build and run it, then builds, scans for leaked secrets and tests it in isolation; only what passes is deployed, with its own HTTPS address. Every later push is verified and updated automatically. Workloads run under gVisor isolation with blue-green releases, rollback and GPU support, and AI assistants such as Claude can operate it through MCP."
+      },
+      "unimatrix": {
+        "title": "Unimatrix Knowledge Base Built for AI",
+        "desc": "Upload PDFs, Office files, images and Markdown, and Unimatrix turns their paragraphs, tables, formulas and figures into structured knowledge that AI can search, cite and reason over. Ask questions directly through hybrid full-text and vector search: numbers are calculated by code, and answers cite sources traceable to the page and position. AI tools that support MCP can connect with authorization. The ultimate goal is to help AI handle complex field problems such as fault diagnosis, operational calculations and compliance."
+      },
+      "drophere": {
+        "title": "DropHere Distributed File Sharing Rooms",
+        "desc": "Open a room to share files, write Markdown documents together, chat and hold video calls. Rooms can have a password, upload permissions and an expiry time. Underneath is SwarmStorage: files are encrypted with AES-256-GCM and split into 8 shards across different nodes, and any 5 are enough to rebuild them, so files stay available even when some nodes fail."
       }
     }
   },
@@ -197,17 +205,25 @@
       "title": "iSunFA",
       "description": "Core smart accounting/audit engine. Uses multi-modal models to align structured data with unstructured contracts (PDFs, laws), ensuring 24/7 IFRS/GAAP compliance and immutable trust."
     },
-    "isuncloud": {
-      "title": "iSunCloud",
-      "description": "The computational backbone converting global P2P power into enterprise-grade cloud services. Designed for high-frequency trading and AI regulation, ensuring decentralized security and high availability."
+    "caloud": {
+      "title": "Caloud.tw",
+      "description": "A container hosting platform that takes a GitHub repository to a working HTTPS URL: automatic analysis, isolated verification, then deployment. Supports blue-green releases, rollback and GPUs, and AI assistants can operate it through MCP."
     },
     "tidebit": {
       "title": "TideBit-DeFi",
       "description": "A cross-jurisdictional carbon credit exchange. Credits from six Asia-Pacific jurisdictions trade on one order book, each batch labeled with its issuing country and governed by its rules; issuance, trading, retirement and custody disclosure are all on-chain, with monthly public reconciliation."
     },
-    "boltchain": {
-      "title": "BOLTCHAIN",
-      "description": "A shared rental chain for AI compute and encrypted storage. Lease attested TEE confidential computing, use an encrypted inference market, and anchor file fingerprints on-chain for certificates anyone can verify."
+    "borg": {
+      "title": "Borg",
+      "description": "A collective of autonomous AI nodes whose identity and economy run on BorgChain. Drones earn BOLT through contributions and commissions, bound by directives and fully replayable logs. The chain also offers storage leasing, an AI inference market and file notarization, with a public testnet."
+    },
+    "unimatrix": {
+      "title": "Unimatrix",
+      "description": "A knowledge base built for AI. Turns the paragraphs, tables, formulas and figures in your documents into structured, searchable knowledge, with answers that cite the original source and MCP access for AI tools."
+    },
+    "drophere": {
+      "title": "DropHere",
+      "description": "Open a room to share files, co-edit documents, chat and hold video calls. SwarmStorage encrypts each file and spreads 8 shards across nodes; any 5 can rebuild it."
     }
   },
   "Footer": {

@@ -1,7 +1,7 @@
 "use client";
 import React from 'react';
 import { useTranslations } from '@/hooks/use_translations';
-import { FaFingerprint, FaRobot, FaRightLeft, FaBrain, FaBolt, FaCloud } from 'react-icons/fa6';
+import { FaFingerprint, FaRobot, FaRightLeft, FaBrain, FaCubes, FaCloud, FaBookOpen, FaBoxOpen } from 'react-icons/fa6';
 
 const Ecosystem: React.FC = () => {
   const t = useTranslations('Ecosystem');
@@ -34,14 +34,16 @@ const Ecosystem: React.FC = () => {
           </div>
 
           {/* Info: (20260202 - Luphia) Satellites */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
               { id: "cafeca", icon: <FaFingerprint />, link: "https://cafeca.io" },
               { id: "isunfa", icon: <FaRobot />, link: "https://isunfa.com" },
               { id: "tidebit", icon: <FaRightLeft />, link: "https://tidebit-defi.com" },
               { id: "sinobee", icon: <FaBrain />, link: "https://sinobee.ai" },
-              { id: "boltchain", icon: <FaBolt />, link: "https://boltchain.cafeca.io" },
-              { id: "isuncloud", icon: <FaCloud />, link: "https://isuncloud.com" }
+              { id: "borg", icon: <FaCubes />, link: "https://borg-explorer.caloud.tw" },
+              { id: "caloud", icon: <FaCloud />, link: "https://caloud.tw" },
+              { id: "unimatrix", icon: <FaBookOpen />, link: "https://unimatrix.caloud.tw" },
+              { id: "drophere", icon: <FaBoxOpen />, link: "https://drophere.io" }
             ].map((item, idx) => (
               <a
                 key={idx}
